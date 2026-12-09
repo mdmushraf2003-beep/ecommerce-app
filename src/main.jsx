@@ -18,7 +18,7 @@ document.documentElement.setAttribute(
 
 ReactDOM.createRoot(document.getElementById("root")).render(
     <React.StrictMode>
-        <BrowserRouter>
+        <BrowserRouter basename="/ecommerce-app">
             <ProductProvider>
                 <App />
             </ProductProvider>
